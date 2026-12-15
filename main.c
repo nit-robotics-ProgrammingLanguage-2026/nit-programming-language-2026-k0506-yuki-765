@@ -2,15 +2,21 @@
 
 int main(void)
 {
-    int r;
-    scanf("%d", &r);
-    if (r >= 0)
+    double r;
+    if (scanf("%lf", &r) != 1)
     {
-        printf("%.2f", r * r * 3.14);
+        printf("NG");
+        return 1;
+    }
+
+    if (r > 0.0)
+    {
+        printf("%.2f", r * r * 22.0);
     }
     else
     {
         printf("NG");
     }
+
     return 0;
 }
